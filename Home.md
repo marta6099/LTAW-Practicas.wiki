@@ -1,1 +1,3 @@
-Welcome to the LTAW-Practicas wiki!
+Esto es un ejemplo de texto....
+# Encabezado
+!Mi primera wiki!!! (de github)
