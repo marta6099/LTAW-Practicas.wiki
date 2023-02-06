@@ -1,3 +1,3 @@
 Esto es un ejemplo de texto....
 # Encabezado
-!Mi primera wiki!!! (de github)
+¡Mi primera wiki!!! (de github)
