@@ -2,10 +2,10 @@
 
 # INDICE
 * [CV](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#curriculum)
-* Especificaciones Equipo
-* Enlaces
-* Autor
-* Licencia
+* [Especificaciones Equipo](https://github.com/marta6099/LTAW-Practicas/wiki#especificaciones-t%C3%A9cnicas)
+* [Enlaces](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#enlaces)
+* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#autor)
+* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#licencia)
 
 ## Curriculum
 * **Datos Personales**
