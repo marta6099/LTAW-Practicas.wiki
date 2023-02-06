@@ -32,7 +32,11 @@ Los equipos desde los que estaremos trabajando serán dos:
 |  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 Gb  |   UBUNTU  |  UHD Graphics 630   |
 |  msi |   2   |   4  |   6  |  8   |
 
-
+## Enlaces
+* [Universidad](https://www.urjc.es/)
+* [Wiki Asignatura] (https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)
+* [Laboratorios] (https://labs.etsit.urjc.es/)
+*[Aula virtual](https://www.aulavirtual.urjc.es/moodle/login/index.php)
 Por hacer:
 
 * Enlaces: Recopilación  de enlaces externos que consideres importantes
