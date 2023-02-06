@@ -25,11 +25,15 @@
   * Vehículo propio.
   * Redes sociales:
     * insertar
+## Especificaciones Técnicas
+Los equipos desde los que estaremos trabajando serán dos:
+|         | Procesador | RAM | Sistema Operativo| Gráficos |
+|---------|-------|------|------|------|
+|  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 Gb  |   UBUNTU  |  UHD Graphics 630   |
+|  msi |   2   |   4  |   6  |  8   |
+
 
 Por hacer:
 
-* Indice de contenido: Enlaces a las diferentes secciones de la pagina principal.
-* Breve CV sobre ti, enlace a redes sociales u otras paginas
-* Descripción tecnica del equipo que se esta usando 
 * Enlaces: Recopilación  de enlaces externos que consideres importantes
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación.
