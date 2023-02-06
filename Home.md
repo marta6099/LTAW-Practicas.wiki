@@ -17,7 +17,7 @@
   * Monitora de extraescolares.
   * Camarera
   * Promotora de ventas
-* **Formación académica:
+* **Formación académica:**
   * Cursando Ingeniera de sistemas audiovisuales y multimedia
   * 2015-2017 Grado de Técnico administrador de redes y sistemas.
 * **Otros datos:**
