@@ -36,7 +36,7 @@ Los equipos desde los que estaremos trabajando serán dos:
 * [Universidad](https://www.urjc.es/)
 * [Wiki Asignatura](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)
 * [Laboratorios](https://labs.etsit.urjc.es/)
-*[Aula virtual](https://www.aulavirtual.urjc.es/moodle/login/index.php)
+* [Aula virtual](https://www.aulavirtual.urjc.es/moodle/login/index.php)
 ## Autor
 Marta Garrido Juez
 ## Licencia
