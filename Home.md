@@ -25,6 +25,7 @@
   * Vehículo propio.
   * Redes sociales:
     * insertar
+    *
 ## Especificaciones Técnicas
 Los equipos desde los que estaremos trabajando serán dos:
 |         | Procesador | RAM | Sistema Operativo| Gráficos |
@@ -38,6 +39,6 @@ Los equipos desde los que estaremos trabajando serán dos:
 * [Laboratorios](https://labs.etsit.urjc.es/)
 * [Aula virtual](https://www.aulavirtual.urjc.es/moodle/login/index.php)
 ## Autor
-Marta Garrido Juez
+[Marta Garrido Juez](https://github.com/marta6099)
 ## Licencia
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
