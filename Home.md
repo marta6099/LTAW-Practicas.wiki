@@ -34,10 +34,10 @@ Los equipos desde los que estaremos trabajando serán dos:
 
 ## Enlaces
 * [Universidad](https://www.urjc.es/)
-* [Wiki Asignatura] (https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)
-* [Laboratorios] (https://labs.etsit.urjc.es/)
+* [Wiki Asignatura](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S0:-Presentaci%C3%B3n-de-la-asignatura)
+* [Laboratorios](https://labs.etsit.urjc.es/)
 *[Aula virtual](https://www.aulavirtual.urjc.es/moodle/login/index.php)
-Por hacer:
-
-* Enlaces: Recopilación  de enlaces externos que consideres importantes
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación.
+## Autor
+Marta Garrido Juez
+## Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
