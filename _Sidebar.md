@@ -1,4 +1,4 @@
-[Home] (https://github.com/marta6099/LTAW-Practicas/wiki)
+[Home](https://github.com/marta6099/LTAW-Practicas/wiki)
 ## Documentacion
 
 * Práctica 1
