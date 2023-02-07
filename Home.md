@@ -24,7 +24,7 @@
   * Carnet de conducir: B
   * Vehículo propio.
   * Redes sociales:
-    * insertar
+    * [Blogger](https://pensandoenticadanoche.blogspot.com/)
     *
 ## Especificaciones Técnicas
 Los equipos desde los que estaremos trabajando serán dos:
