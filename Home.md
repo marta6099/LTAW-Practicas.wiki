@@ -11,8 +11,8 @@
 * **Datos Personales**
   * **Nombre:** Marta Garrido
   * **Dirección:** Fuenlabrada, sin número.
-  * **Teléfono:** ########
-  * **Email:** ######
+  * **Teléfono:** 123456789
+  * **Email:** hola@gmail.com
 * **Formación laboral.**
   * Monitora de extraescolares.
   * Camarera
