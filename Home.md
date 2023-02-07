@@ -30,8 +30,8 @@
 Los equipos desde los que estaremos trabajando serán dos:
 |             |            Procesador               |   RAM   | Sistema Operativo|      Gráficos       |
 |-------------|-------------------------------------|---------|------------------|---------------------|
-|  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 Gb  |      UBUNTU      |  UHD Graphics 630   |
-|  msi |   2   |   4  |   6  |  8   |
+|  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 GB  |      UBUNTU      |  UHD Graphics 630   |
+|     MSI     |  Intel core i7-8500 CPU @3.20GHz    |   32 GB |    WINDOWS 10    |  NVIDIA GEFORCE 1080|
 
 ## Enlaces
 * [Universidad](https://www.urjc.es/)
