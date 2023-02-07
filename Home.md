@@ -28,9 +28,9 @@
     *
 ## Especificaciones Técnicas
 Los equipos desde los que estaremos trabajando serán dos:
-|         | Procesador | RAM | Sistema Operativo| Gráficos |
-|---------|-------|------|------|------|
-|  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 Gb  |   UBUNTU  |  UHD Graphics 630   |
+|             |            Procesador               |   RAM   | Sistema Operativo|      Gráficos       |
+|-------------|-------------------------------------|---------|------------------|---------------------|
+|  HP Pavilion|  Intel core i5-8500 CPU @3.00GHz    |   8 Gb  |      UBUNTU      |  UHD Graphics 630   |
 |  msi |   2   |   4  |   6  |  8   |
 
 ## Enlaces
