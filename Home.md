@@ -25,7 +25,7 @@
   * Vehículo propio.
   * Redes sociales:
     * [Blogger](https://pensandoenticadanoche.blogspot.com/)
-    * [Linkedin)(https://www.linkedin.com/notifications/?filter=all)
+    * [Linkedin](https://www.linkedin.com/notifications/?filter=all)
 ## Especificaciones Técnicas
 Los equipos desde los que estaremos trabajando serán dos:
 |             |            Procesador               |   RAM   | Sistema Operativo|      Gráficos       |
