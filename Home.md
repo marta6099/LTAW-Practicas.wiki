@@ -1,6 +1,9 @@
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P0/wiki/imagenprincipal(1).jpg?raw=true)
 
 # INDICE
+'''
+<span style = "color: red"> </style>
+'''
 * [CV](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#curriculum)
 * [Especificaciones Equipo](https://github.com/marta6099/LTAW-Practicas/wiki#especificaciones-t%C3%A9cnicas)
 * [Enlaces](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#enlaces)
