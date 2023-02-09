@@ -2,7 +2,7 @@
 
 # INDICE
 '''
-<span style="color:red"> *some emphasized markdown text*</span>
+<span style="color:red"></span>
 '''
 * [CV](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#curriculum)
 * [Especificaciones Equipo](https://github.com/marta6099/LTAW-Practicas/wiki#especificaciones-t%C3%A9cnicas)
