@@ -29,7 +29,7 @@ Para poder hacer uso de mi tienda online, deberas seguir los siguientes pasos:
 * * Tacones
 * * Botas
 Te adjunto un video de animación para que puedas ver todo lo que se puede hacer en ella.
-![https://github.com/marta6099/LTAW-Practicas/blob/main/P1/wiki/video.gif?raw=true](Gif)
+![](https://github.com/marta6099/LTAW-Practicas/blob/main/P1/wiki/video.gif?raw=true)
 
 ## Autor
 [Marta Garrido Juez](https://github.com/marta6099)
