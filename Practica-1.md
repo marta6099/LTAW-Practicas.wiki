@@ -22,12 +22,12 @@ Para poder hacer uso de mi tienda online, deberas seguir los siguientes pasos:
 2. Descargarte la carpeta P1, la carpeta wiki no es necesario.
 3. Abriendo un terminal, ya sea en linux o windows, deberás introducir la siguiente linea: **_node tienda.js _**
 4. En ese mismo terminal nos mostrara la siguiente linea:
-> ** Servidor activado. Escuchando en puerto 9000 **
+> Servidor activado. Escuchando en puerto 9000 
 5. Puedes abrir cualquier navegador, aunque el mejor para programadores suele ser firefox. En la pestaña de busqueda introduce lo siguiente: _localhost:9000_
 6. Una vez introducido estarás dentro de mi tienda, y solo quedará navegar por ella. Encuentras tres productos:
-* * Deportivas
-* * Tacones
-* * Botas
+  * Deportivas
+  * Tacones
+  * Botas
 Te adjunto un video de animación para que puedas ver todo lo que se puede hacer en ella.
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P1/wiki/video.gif?raw=true)
 
