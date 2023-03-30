@@ -31,6 +31,9 @@ Para poder hacer uso de mi tienda online, deberas seguir los siguientes pasos:
 Te adjunto un video de animación para que puedas ver todo lo que se puede hacer en ella.
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P1/wiki/video.gif?raw=true)
 
+## MEJORAS
+Hemos añadido css en todas las paginas del HTML, en la inicial aparte del css disponemos de js, en el menú, En cada css le hemos dado estilo a los botones, a las imágenes y a las tablas que aparecen en el HTML.
+
 ## Autor
 [Marta Garrido Juez](https://github.com/marta6099)
 ## Licencia
