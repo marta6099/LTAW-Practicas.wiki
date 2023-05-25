@@ -4,7 +4,7 @@
 * [CV](https://github.com/marta6099/LTAW-Practicas/wiki#curriculum)
 * [Especificaciones Equipo](https://github.com/marta6099/LTAW-Practicas/wiki#especificaciones-t%C3%A9cnicas)
 * [Enlaces](https://github.com/marta6099/LTAW-Practicas/wiki#enlaces)
-* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#autor)
+* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki#autor)
 * [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Home/_edit#licencia)
 
 ## Curriculum
