@@ -1,11 +1,14 @@
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P3/wiki/fotoportadap3.jpg?raw=true)
 # INDICE
-* [Servidor web](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#especificaciones)
-* [Navegador](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#navegador)
-* [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#manual-de-usuario)
-* [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#mejoras)
-* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#autor)
-* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#licencia)
+* [Especificaciones](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#especificaciones)
+* [Back-end](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#back-end)
+  *[Servidor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#servidor)
+  *[Cliente](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#cliente)
+*[Front-end](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#front-end)
+* [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#mejoras)
+* [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#manual-de-usuario)
+* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#autor)
+* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#licencia)
 
 ## Especificaciones
 Lo que debemos realizar en esta practica es una aplicación chat, en la que múltiples usuarios puedan hablar entre sí a través del Navegador. Para ello debemos crear un servidor con node.js, al que se conectaran distintos clientes desde los distintos navegadores, o desde el mismo pero en distintas ventanas.
@@ -31,7 +34,7 @@ Si se conecta un nuevo usuario lo sumará al contador de usuarios y le enviara u
 ### Cliente
 En esta parte hemos obtenido los elementos de la interfaz, declaramos las variables necesarias, como el nombre del usuario que se ha registrado. _**Debe identificarse para poder mandar mensajes**_ 
 
-### Front-End
+## Front-End
 Formado por los ficheros: 
 * Chat.css
 * Chat.html
