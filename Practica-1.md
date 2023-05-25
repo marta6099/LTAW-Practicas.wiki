@@ -1,4 +1,12 @@
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P1/wiki/Practica1.jpg?raw=true)
+# INDICE
+* [Servidor web](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#servidor-web)
+* [Navegador](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#navegador)
+* [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#manual-de-usuario)
+* [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#mejoras)
+* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#autor)
+* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-1#licencia)
+
 # Documentación técnica
 ## Servidor Web
 Nuestro servidor web se ha implementado utilizando nodejs. Este servidor se encuentra en el archivo tienda.js. Para este servidor hemos seguido la siguiente estructura:
