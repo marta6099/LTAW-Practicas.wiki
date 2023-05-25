@@ -28,6 +28,7 @@ Dentro del servidor debemos importar las siguientes dependencias:
 * express
 * colors
 * socket.io
+
 Declaramos el puerto donde escucha dicho servidor, en este caso, el puerto 9000. Además, declaramos las variables de los mensaje de respuesta del servidor y del contador de usuario.
 Si se conecta un nuevo usuario lo sumará al contador de usuarios y le enviara un mensaje de bienvenida al nuevo usuario y al resto se le mandará el siguiente mensaje: **Un nuevo usuario se ha conectado**, por defecto si este se desconecta, el mensaje que se mandará será: **Un usuario se ha desconectado**
 
