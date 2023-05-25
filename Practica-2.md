@@ -1,0 +1,1 @@
+![](https://github.com/marta6099/LTAW-Practicas/blob/main/P2/wiki/fotoportadap2.jpg?raw=true)
