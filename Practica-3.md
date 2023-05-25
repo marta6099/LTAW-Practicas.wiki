@@ -2,8 +2,8 @@
 # INDICE
 * [Especificaciones](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#especificaciones)
 * [Back-end](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#back-end)
-    * * [Servidor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#servidor)
-    * * [Cliente](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#cliente)
+    *  [Servidor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#servidor)
+    *  [Cliente](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#cliente)
 * [Front-end](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#front-end)
 * [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#mejoras)
 * [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-3#manual-de-usuario)
