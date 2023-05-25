@@ -1,11 +1,10 @@
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P4/wiki/fotoportadap4.jpg?raw=true)
 # Indice
 * [Especificaciones tecnicas](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#especificaciones-tenicas)
-* [Navegador](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-2#navegador)
-* [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-2#manual-de-usuario)
-* [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-2#mejoras)
-* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-2#autor)
-* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-2#licencia)
+* [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#manual-de-usuario)
+* [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#mejoras)
+* [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#autor)
+* [Licencia](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#licencia)
 ## Especificaciones técnicas
 Debemos convertir el servidor chat de la práctica anterior, es decir, la práctica p3 en una aplicación nativa con electron. El objetivo será que personas se puedan descargar la app para sus plataformas y así poder ejecutarla y conectarse desde cualquier dispositivo desde su red privada y chatear entre ellos. 
 El servidor tiene en su interfaz gráfica donde nos muestra la siguiente información:
