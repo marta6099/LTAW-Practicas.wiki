@@ -1,6 +1,6 @@
 ![](https://github.com/marta6099/LTAW-Practicas/blob/main/P4/wiki/fotoportadap4.jpg?raw=true)
 # Indice
-* [Especificaciones tecnicas](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#especificaciones-tenicas)
+* [Especificaciones tecnicas](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#especificaciones-t%C3%A9cnicas)
 * [Manual de usuario](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#manual-de-usuario)
 * [Mejoras](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#mejoras)
 * [Autor](https://github.com/marta6099/LTAW-Practicas/wiki/Practica-4#autor)
